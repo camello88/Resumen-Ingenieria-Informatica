@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+   
+}
+
+header{
+    justify-items: center;
+    align-content: center;
+    height: 25vh;
+    text-align: center;
+    background-image:url(imagencabezera2.jpg);
+    background-size:cover;
+}
+.titulocabezera{
+    text-decoration: underline;
+    border-radius: 20px;
+    border-color: aqua;
+    color: antiquewhite;
+    width: 50vw;
+    margin-bottom: 4vh;
+    border: 2px solid;
+}
+.textcabezera{
+    width: max-content;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    padding-left: 4px;
+    padding-right: 4px;
+}
+
+
+
+.cajacuerpo{
+    height: auto;
+}
+.cajaarticulos{
+    border-color: blue;
+    display: flex;
+    flex-direction: row;
+    height: 200vh;
+    align-content: space-around;
+    justify-content: space-around;
+    border: 5px solid;
+    background-image:url(imagencabezera2.jpg);
+    background-size:cover;
+    flex-wrap: wrap;
+}
+.cuatrititulo{
+    text-align: center;
+    align-content: center;
+    background-color: rgb(0, 0, 0);
+    color: rgb(0, 255, 13);
+    width: 70%;
+    border-radius: 30px;
+    height: 10%;
+    margin: 2%;
+}
+.años{
+    color: white;
+    text-align: center;
+    align-content: center;
+   background-color: black;
+    height: 10%;
+    width: 100%;
+    border-radius: 30px;
+}
+.p{
+    justify-items: center;
+}
+.cajacuatri{
+    display: flex;
+    flex-direction: row;
+    height: 88%;
+    width: 100%;
+    
+    justify-content: space-around;
+}
+.cuatri{
+    width: 45%;
+    height: 100%;
+    align-content: start;
+    justify-items: center;
+    text-align: center;
+    flex-direction: column;
+    
+}
+
+.cajaaño{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    height: 30%;
+   
+  
+    border-radius: 30px;
+   
+}
+.materias{
+    height: 90%;
+    width: 100%;
+    justify-content: space-around;
+    display: flex;
+    flex-direction: column;
+    border-radius:20px ;
+    background-color: rgb(3, 102, 102);
+}
+.M{
+    border: 2px solid green;
+    border-radius: 20px;
+}
+a{
+    color: antiquewhite;
+    text-decoration: none;
+}
